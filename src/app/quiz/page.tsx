@@ -1,0 +1,2 @@
+"use client";import { ArrowLeft } from "lucide-react";import Link from "next/link";
+export default function Page(){return(<div className="min-h-screen bg-[#FAFAFA] flex items-center justify-center px-4"><div className="text-center"><h1 className="text-2xl font-black mb-4" style={{color:"#3B82F6"}}>quiz — Coming Soon</h1><p className="text-gray-400 mb-6">This feature unlocks with Study Buddy Pro.</p><Link href="/" className="text-sm" style={{color:"#3B82F6"}}>← Back</Link></div></div>);}
